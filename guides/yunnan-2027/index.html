@@ -2,9 +2,9 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><meta name="format-detection" content="telephone=no"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#183d4e"><meta name="description" content="深圳往返，大理与玉龙雪山的双人春节旅行。4/5天自由切换、每日路线、双人预算和出发清单。">
-<meta property="og:title" content="去有雪的地方 · 大理丽江双人旅行"><meta property="og:description" content="把新年的几天，留给洱海的风和玉龙的雪。深圳往返 · 2027春节 · 4–5天。">
-<title>去有雪的地方｜2027 大理·丽江双人旅行</title>
+<meta name="theme-color" content="#183d4e"><meta name="description" content="深圳往返，大理与玉龙雪山的双人春节旅行。每日路线地图、海拔变化、时间轴、双人预算和出发清单。">
+<meta property="og:title" content="从洱海到玉龙雪山 · 行程地图与海拔"><meta property="og:description" content="把新年的几天，留给洱海的风和玉龙的雪。深圳往返 · 2027春节 · 4–5天。">
+<title>大理到玉龙雪山｜路线地图、时间轴与海拔</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='12' fill='%23183d4e'/%3E%3Cpath d='M6 30L20 9l14 21z' fill='%23e5f0ec'/%3E%3Cpath d='M14 18l6-9 6 9-6-3z' fill='white'/%3E%3C/svg%3E">
 <style>
 :root{--ink:#173d4b;--muted:#60727a;--teal:#277869;--orange:#bb542f;--line:#dce6e6;--paper:#f6f9f9;--serif:"Songti SC","Noto Serif CJK SC","STSong","SimSun",serif}
@@ -16,38 +16,195 @@
 @media print{.topbar,.subnav,.mobile-nav,.share,.btn,.plan-controls,.day-list,.preset-buttons,.modal-overlay,.photo-caption,.toast{display:none!important}.hero{min-height:260px}.hero-inner{padding:40px 0}.hero h1{font-size:40px}.hero-stamp{display:none}.trip-strip{margin:0}.wrap{padding:0 10px}.section{padding:25px 0}.itinerary,.budget-layout,.split,.check-layout{display:block}.day-panel{min-height:0}.budget-result{position:static}.snow-section{background:white;color:#173d4b}.snow-section *{color:#173d4b!important}.footer{padding:20px}.section,article{break-inside:avoid}}
 
 .prose,.stop p,.travel-card p,.fact p,.snow-list,.snow-section details p,.callout,.stay-card p,.check-row{font-size:1rem}.day-tab strong{font-size:.94rem}.photo-caption{bottom:48px}
-@media(max-width:640px){.day-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));overflow:visible;gap:8px}.day-tab{min-width:0;padding:12px}.day-tab .day-number{font-size:1rem;margin-bottom:3px}.day-tab .date{font-size:.8rem}.day-tab strong{font-size:.9rem}.mobile-nav{background:#fff}.hero h1{font-size:clamp(2.25rem,12.4vw,3.25rem)}.section h2{font-size:1.65rem}.mobile-nav a,.mobile-nav button{font-size:.8rem}.btn{min-height:44px}.subnav{background:#f6f9f9}.photo-caption{bottom:33px}.toast{z-index:120}}.toast{z-index:120}</style>
+@media(max-width:640px){.day-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));overflow:visible;gap:8px}.day-tab{min-width:0;padding:12px}.day-tab .day-number{font-size:1rem;margin-bottom:3px}.day-tab .date{font-size:.8rem}.day-tab strong{font-size:.9rem}.mobile-nav{background:#fff}.hero h1{font-size:clamp(2.25rem,12.4vw,3.25rem)}.section h2{font-size:1.65rem}.mobile-nav a,.mobile-nav button{font-size:.8rem}.btn{min-height:44px}.subnav{background:#f6f9f9}.photo-caption{bottom:33px}.toast{z-index:120}}.toast{z-index:120}.topbar{height:52px;border:0;background:linear-gradient(#0e253766,transparent)}
+.hero{min-height:205px;height:205px;align-items:flex-end}
+.hero .hero-inner{padding-top:0;padding-bottom:24px;margin:0 auto}
+.hero>img{object-position:50% 48%}
+.hero:after{background:linear-gradient(90deg,#082839e0,#0b344252 74%),linear-gradient(0deg,#1233447d,transparent)}
+.hero h1{font-size:clamp(2rem,4vw,3.15rem);letter-spacing:.055em;line-height:1.25;margin:0 0 10px}
+.hero .hero-tags{margin:0;display:flex;gap:12px;font-size:.94rem}
+.toplinks .share{min-height:38px}
+.subnav{margin:0;z-index:12}.subnav .nav-inner{height:50px}
+.trip-strip{margin:8px 0 0}
+#itinerary{padding:26px 0 12px;scroll-margin-top:-26px}
+.atlas-head,.day-title,.profile-title,.time-label,.spot,.player,#dayTabs,.map-tools{display:flex;align-items:center;justify-content:space-between}
+.atlas-head{margin:0 0 17px}.atlas-head h2{font-size:1.68rem;line-height:1.4;margin:3px 0 0}
+.atlas-head .eyebrow{font-size:.78rem;margin:0}
+.atlas-head .plan-controls{margin:0;display:flex;align-items:center;gap:16px}
+.atlas-head .segment{padding:3px;margin-bottom:0}.atlas-head .segment button{min-height:37px;font-size:.94rem;padding:6px 17px}
+.atlas-head .date-field input{font-size:.95rem;min-height:44px;max-width:163px;padding:7px 10px;background:white;color:var(--ink);font-family:inherit}
+#dayTabs{gap:6px;margin:0 0 14px}
+.mode-tab{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;padding:8px 4px;min-height:48px;background:white;border:1px solid #d5e3e4;border-radius:10px;font-weight:650;color:#234852;font-size:1rem}
+.mode-tab small{font-size:.83rem;color:var(--teal);font-weight:650}
+.mode-tab[aria-pressed=true]{background:#153f4d;border-color:#153f4d;color:white}
+.mode-tab[aria-pressed=true] small{color:#bdeee4}
+.atlas{display:grid;grid-template-columns:minmax(0,1.13fr) minmax(0,1fr);gap:23px;align-items:start}
+.map-pane,.plan-pane{min-width:0}
+.map-pane{position:sticky;top:60px;border:1px solid #d5e2df;border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 7px 24px #163c4d09}
+.canvas-map{position:relative;background:#dee8dc;isolation:isolate;overflow:hidden}
+#geoMap{position:relative;width:100%;aspect-ratio:348/300}
+#geoMap>svg,#profile svg{display:block;width:100%;height:auto;font-family:"PingFang SC","Microsoft YaHei",sans-serif}
+.svg-target{cursor:pointer;touch-action:manipulation;user-select:none}
+.bearing,.map-key,.map-tools button{background:#fffffff2;box-shadow:0 2px 7px #23445124;border-radius:9px;color:var(--ink);line-height:1.25}
+.bearing{position:absolute;top:10px;right:10px;display:grid;justify-items:center;font-size:12px;font-weight:800;padding:5px 7px 7px;gap:2px;pointer-events:none}
+.map-tools{position:absolute;left:10px;top:10px;gap:7px}
+.map-tools button{min-height:37px;min-width:38px;font-weight:650;font-size:.875rem;padding:6px 10px}
+.map-tools #zoomMap{font-size:22px;padding:1px}
+.scale{position:absolute;left:12px;bottom:8px;width:100%;color:#123846;font-size:12px;pointer-events:none;display:flex;align-items:center;gap:5px;font-weight:650;text-shadow:0 0 3px white,0 1px 4px white}
+.scale b{display:block;height:6px;border:2px solid #173e48;border-top:none;background:#ffffff99}
+.map-key{position:absolute;left:12px;bottom:33px;font-size:12px;padding:5px 8px;pointer-events:none}
+.spot{padding:16px 20px 10px;gap:10px}.spot>div{display:flex;flex-direction:column;line-height:1.5}
+.spot small,.terrain-credits,#timeGap,#plotNote,.profile-title small,.time-label span{color:#506d72;font-size:.8rem;font-weight:400}
+.spot strong{font-size:1.2rem}.spot #spotAlt{color:#b34824;font-variant-numeric:tabular-nums}
+#where,#snowRoute,#openDay,#jumpIce{display:inline-flex;align-items:center;gap:4px;color:#166b61;background:#e7f4ef;border-radius:8px;padding:8px 11px;font-size:.9rem;text-decoration:none;font-weight:650;white-space:nowrap;min-height:40px}
+#where .icon{width:16px;height:16px}
+.player{padding:5px 18px 13px;gap:8px}.player button{border-radius:9px;background:#edf3f2;color:var(--ink);font-size:.94rem;min-height:40px;flex:1;padding:4px 9px}
+.player button:disabled{opacity:.45;cursor:default}.player #playRoute{color:white;background:#166b61}
+#stepCount{font-size:.875rem;font-variant-numeric:tabular-nums;min-width:43px;text-align:center}
+.terrain-credits{font-size:12px;line-height:1.5;padding:0 8px 10px;text-align:center}
+.terrain-credits a{color:#4e6b70;text-decoration:none}
+.plan-pane{padding:22px;background:#fff;border-radius:16px;border:1px solid #d5e2df}
+#tripDay{font-size:.92rem;color:#217365;font-weight:600}
+.day-title{gap:6px}.day-title h3{margin:3px 0 0;font-size:1.32rem;line-height:1.36;font-family:inherit}
+.plan-pane p{margin:6px 0 12px;color:#405e66;font-size:1rem;line-height:1.6}
+.walk-row{border-radius:8px;background:#f8efe6;padding:9px 12px;color:#994221;font-size:14px;display:flex;align-items:center;flex-wrap:wrap;gap:2px 10px;margin-bottom:12px}
+.walk-row label{display:flex;align-items:center;gap:6px;font-size:1rem;font-weight:650;cursor:pointer;min-height:34px}
+.walk-row input{width:19px;height:19px;margin:0;accent-color:#ab4b29}
+.profile-title,.time-label{font-size:1rem;font-weight:650;line-height:1.4}.profile-title span{color:#ac4723;font-size:.9rem}
+.elevation{border-top:1px solid #e1eae8;padding:12px 0 10px}
+#profile{margin:4px -5px 1px}
+.station-story{background:#eef5f2;border-radius:10px;padding:12px 14px;margin:2px 0 16px}
+.station-story strong{font-weight:700;display:inline-block;margin-right:7px}
+.station-story p{margin:4px 0 0}#openDay{padding:4px 0;background:transparent;min-height:32px;text-decoration:underline;text-underline-offset:4px}
+#stationList{margin:8px 0 0;padding:0;list-style:none}
+.station{display:grid;grid-template-columns:87px 14px minmax(0,1fr) auto;align-items:center;gap:8px;text-align:left;position:relative;width:100%;min-height:43px;background:none;color:#244650;font-size:1rem;padding:6px 10px;border-radius:8px;line-height:1.45}
+.station i{width:10px;height:10px;border:2px solid #288676;border-radius:50%;display:block;background:white;position:relative}
+.station:before{position:absolute;content:"";width:1px;height:100%;background:#b5d4ca;left:110px;top:0}
+li:first-child>.station:before{top:50%;height:50%}li:last-child>.station:before{height:50%}
+.station.is-current{background:#fcf0e6;color:#a23e1c;font-weight:650}.station.is-current i{background:#c45027;border-color:#c45027}
+.st-head,.st-time{font-size:.88rem;font-variant-numeric:tabular-nums}
+#warning{color:#843b1f;padding:13px;background:#fcf0e6;border-radius:10px;margin-top:13px;line-height:1.65}
+#planNote{margin:13px 0 10px;font-size:.94rem}
+#morePlan,.map-notes{margin:8px 0;border:1px solid var(--line);border-radius:10px;background:white}
+#itinerary summary{padding:12px 15px;cursor:pointer;font-weight:600}
+.map-notes p{padding:0 16px;color:#475f65;line-height:1.7}
+#itinerary [hidden]{display:none!important}
+#jumpIce{margin-top:12px;color:var(--ink)}
+@media(max-width:940px){
+ .atlas{grid-template-columns:minmax(0,1.04fr) minmax(0,1fr);gap:12px}.plan-pane{padding:15px}.spot{padding:14px 12px 8px;gap:5px}
+ .spot strong{font-size:1.05rem}.day-title h3{font-size:1.14rem}.station{grid-template-columns:72px 12px minmax(0,1fr) auto;padding:6px 5px;gap:5px}
+ .station:before{left:86.5px}.station .st-time,.station .st-head{font-size:13px}
+}
+@media(max-width:760px){
+ .topbar{height:45px;padding:0 15px}.topbar .brand{font-size:.9rem}.topbar .share{min-height:34px}
+ .hero{height:139px;min-height:139px}.hero .hero-inner{padding:0 15px 15px}.hero h1{font-size:1.9rem;margin-bottom:6px}
+ .hero .hero-tags{font-size:.82rem;gap:8px;line-height:1.45}
+ .subnav .nav-inner{height:42px;gap:20px;padding:0 14px}.nav-inner a{font-size:.875rem}
+ #itinerary{padding:12px 0 4px;scroll-margin-top:-41px}#itinerary>.wrap{padding:0 12px}
+ .atlas-head>div:first-child,.atlas-head .date-field span{display:none}
+ .atlas-head{margin-bottom:10px}.atlas-head .plan-controls{flex-wrap:nowrap;gap:7px;justify-content:space-between;width:100%}
+ .atlas-head .segment{flex:1;max-width:290px}.atlas-head .segment button{flex:1;padding:4px 5px;font-size:.875rem;min-height:34px}
+ .atlas-head .date-field{width:auto}.atlas-head .date-field input{max-width:145px;min-height:42px;font-size:.875rem;padding:5px 7px}
+ #dayTabs{gap:4px;margin:0 0 10px}.mode-tab{flex-direction:column;padding:5px 0;line-height:1.4;font-size:.94rem;gap:0;min-height:52px;border-radius:8px}
+ .mode-tab small{font-size:12px}
+ .atlas{display:flex;flex-direction:column;gap:10px}.map-pane,.plan-pane{width:100%;position:relative;top:0;border-radius:12px}
+ .plan-pane{display:flex;flex-direction:column}.elevation{order:-3;border:none;padding:0 0 8px}.walk-row{order:-2}
+ .day-title{order:-1;border-top:1px solid var(--line);padding-top:10px}.day-title h3{font-size:1.12rem}
+ .atlas .spot{padding:9px 12px}.spot small{font-size:12px}.spot strong{font-size:1.05rem}
+ .atlas #where{font-size:.84rem;padding:7px;min-height:38px}
+ .player{padding:0 12px 7px}.player button{min-height:38px;font-size:.9rem}
+ .terrain-credits{font-size:11px;padding-bottom:7px}.map-tools{left:7px;top:7px}.bearing{right:7px;top:7px}
+ .map-tools button{min-height:34px;min-width:34px;font-size:13px;padding:4px 8px}
+ .scale{left:8px;bottom:5px}
+ .station{gap:5px;font-size:.95rem;min-height:44px}.st-head{white-space:nowrap}
+ .trip-strip{margin:8px 0}
+}
+@media(max-width:365px){
+ .atlas-head .date-field input{max-width:125px;font-size:13px}.atlas-head .segment button{font-size:13px}
+ .spot strong{font-size:.94rem}.spot #where .icon{display:none}.atlas .spot{padding:8px}.terrain-credits{font-size:10px}
+ .hero h1{font-size:1.65rem}
+}
+.atlas .map-key{position:static;box-shadow:none;text-align:center;font-size:13px;color:#416169;padding:0 6px 4px}
+.atlas .map-key:before{content:"路线示意　";font-weight:650;color:#176e65}
+@media(max-width:760px){#dayTabs{scroll-margin-top:-38px}.map-pane{scroll-margin-top:-37px}}
+</style>
 </head>
 <body>
 <svg aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden"><defs>
 <symbol id="i-mountain" viewBox="0 0 32 32"><path d="M3 26 13 7l5 9 4-6 8 16H3Z"/><path d="m9 15 4 2 4-3m3 0 2 3 3-2"/></symbol><symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol><symbol id="i-share" viewBox="0 0 24 24"><path d="M12 16V3m-4 4 4-4 4 4M5 11v9h14v-9"/></symbol><symbol id="i-route" viewBox="0 0 24 24"><circle cx="5" cy="5" r="2"/><circle cx="19" cy="19" r="2"/><path d="M7 5h10a4 4 0 0 1 0 8H7a4 4 0 0 0 0 8h8"/></symbol><symbol id="i-wallet" viewBox="0 0 24 24"><path d="M3 6h17v15H3V6Zm0 0 14-3v3m-2 6h6v5h-6z"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="17" rx="2"/><path d="M9 4V2h6v2m-7 9 3 3 6-7"/></symbol></defs></svg>
-<header class="topbar"><a class="brand" href="#top"><svg class="icon"><use href="#i-mountain"/></svg>山海之间</a><div class="toplinks"><a href="#itinerary">旅行计划</a><a href="#budget">预算手账</a><button class="share" data-share><svg class="icon"><use href="#i-share"/></svg>分享攻略</button></div></header>
+<header class="topbar"><a class="brand" href="#top"><svg class="icon"><use href="#i-mountain"/></svg>山海之间</a><div class="toplinks"><a href="#itinerary">行程地图</a><a href="#budget">预算手账</a><button class="share" data-share><svg class="icon"><use href="#i-share"/></svg>分享攻略</button></div></header>
 <main id="top">
-<section class="hero"><img src="snow.jpg" alt="从白沙一带遥望玉龙雪山群峰" fetchpriority="high"><div class="wrap hero-inner"><div class="eyebrow">Yunnan · A winter journey for two</div><h1>去有雪的地方<br><em>过一个慢年。</em></h1><p class="hero-desc">把新年的几天，留给洱海的风、<br>古城的灯，和玉龙雪山上的一场相遇。</p><div class="hero-tags"><span>2027 春节</span><span>大理 · 丽江</span><span>深圳往返 · 双人</span></div><a class="btn light" href="#itinerary">展开我们的行程 <svg class="icon"><use href="#i-route"/></svg></a></div><div class="hero-stamp" aria-hidden="true">TAKE IT SLOW<strong>4–5</strong>DAYS IN YUNNAN</div><span class="photo-caption">玉龙雪山风景参考 · 非实时雪况</span></section>
+<section class="hero"><img src="snow.jpg" alt="从白沙一带遥望玉龙雪山" fetchpriority="high"><div class="wrap hero-inner"><h1>从洱海到玉龙雪山</h1><div class="hero-tags"><span>2027 春节</span><span>深圳往返</span><span>双人 · 4–5 天</span></div></div></section>
+<nav class="subnav" aria-label="攻略章节"><div class="wrap nav-inner"><a href="#itinerary" class="active">行程地图</a><a href="#overview">路线思路</a><a href="#transport">怎么去</a><a href="#snow">雪山攻略</a><a href="#budget">双人预算</a><a href="#checklist">出发清单</a></div></nav>
+<section id="itinerary" aria-label="路线地图">
+ <div class="wrap">
+  <div class="atlas-head">
+   <div><div class="eyebrow">Yunnan · Route atlas</div><h2>行程地图</h2></div>
+   <div class="plan-controls"><div class="segment" aria-label="选择行程天数"><button data-days="5" class="active" aria-pressed="true">5 天 4 晚</button><button data-days="4" aria-pressed="false">4 天 3 晚</button></div><label class="date-field"><span>出发日期</span><input aria-label="出发日期" id="startDate" type="date" value="2027-02-08" min="2027-01-01" max="2027-12-31"></label></div>
+  </div>
+  <div id="dayTabs" aria-label="按天切换地图"></div>
+  <div class="atlas">
+   <div class="map-pane">
+    <div class="canvas-map">
+     <div id="geoMap"></div>
+     <div class="map-tools"><button type="button" id="zoomMap" aria-label="放大地图">＋</button><button type="button" id="scopeMap" hidden>看市区接驳</button></div>
+    </div>
+    <div class="spot">
+     <div aria-live="polite"><small id="spotTime"></small><strong id="spotName"></strong></div>
+     <div><strong id="spotAlt"></strong><small id="spotDelta"></small></div>
+     <a id="where" target="_blank" rel="noopener"></a>
+    </div>
+    <div class="player"><button id="stepBack" aria-label="上一站">上一站</button><span id="stepCount"></span><button id="playRoute">播放</button><button id="stepNext" aria-label="下一站">下一站</button></div>
+    <div class="map-key" id="routeKey"></div>
+    <div class="terrain-credits"><a href="https://openfreemap.org/">OpenFreeMap</a> · <a href="https://www.openmaptiles.org/">© OpenMapTiles</a> · <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap</a> · <a href="https://registry.opendata.aws/terrain-tiles/">地形</a></div>
+   </div>
+   <div class="plan-pane">
+    <div class="day-title"><div><div id="tripDay"></div><h3 id="sceneTitle"></h3></div><button type="button" id="snowRoute">看雪山</button></div>
+    <p id="routeIntro"></p>
+    <div class="walk-row" id="walkRow" hidden><label><input id="walk" type="checkbox"> 加入 4,680 米步行段</label><div id="snowChange"></div></div>
+    <div class="elevation">
+     <div class="profile-title"><b>海拔变化 <small>米</small></b><span id="highPoint"></span></div>
+     <div id="profile"></div><div id="plotNote"></div>
+    </div>
+    <div class="station-story"><strong id="stepHeading"></strong><span id="timeGap"></span><p id="story"></p><button id="openDay"></button></div>
+    <div class="time-label">行程时间轴 <span>示例时刻 · 点站点切换</span></div>
+    <ol id="stationList"></ol>
+    <div id="warning" hidden>大索道上行垂直升高 1,150 米。头痛、恶心等不适出现时停止上升，症状加重时及时下撤并求助。静息气短、步态不稳或意识异常时立即求救。</div>
+   </div>
+  </div>
+  <div id="planNote" class="section-note"></div>
+  <details id="morePlan"><summary>展开当天的餐饮、住宿和行程细节</summary><article class="day-panel" id="dayPanel"></article></details>
+  <details class="map-notes"><summary>地图、时间和海拔怎么读</summary>
+   <p>地图上方为北，路线表示行进方向和先后顺序。深圳在图外，航线仅标方向。往返同一地点请点时间轴切换去程和回程。图中连线不能用于驾车或徒步导航。</p>
+   <p>所有时刻均为排程示例。航班、动车、换乘和索道时段按实际预订调整。曲线横轴按停靠顺序等距绘制，纵轴根据当日海拔范围调整，只表示各站地面海拔。它不包含飞机高度、沿途地形或累计爬升。</p>
+   <p>城市、车站及湖畔用区域近似值，蓝月谷约 2,900 米。冰川公园上下站以<a href="https://static.cninfo.com.cn/finalpage/2026-03-24/1225026384.PDF#page=10">索道运营方年报</a>为准。4,680 米为可选栈道观景点，不是雪山主峰。<a href="https://www.lijiang.cn/article/167852.html">景区分流提示</a> · <a href="https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html">高海拔出行建议</a></p>
+   <p>底图以 OpenFreeMap 地物、道路和水系及 <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md">Mapzen Terrain Tiles</a> 地形数据绘制。海拔资料来自 USGS、NASA SRTM 等。<a href="https://www.openstreetmap.org/copyright">© OpenStreetMap 贡献者 · ODbL</a>。站点位置用代表点，集合以景区通知为准。</p>
+  </details>
+ </div>
+</section>
 <div class="wrap"><div class="trip-strip"><div class="strip-cell"><div class="strip-label">推荐出行窗口 · 可调整</div><div class="strip-value" id="dateSummary">02.08 — 02.12</div></div><div class="strip-cell"><div class="strip-label">推荐节奏</div><div class="strip-value"><span class="large" id="daysStat">5</span> 天 <span id="nightsStat">4 晚</span></div></div><div class="strip-cell"><div class="strip-label">双人预算参考 · 非报价</div><div class="strip-value accent">约 <span class="large" id="budgetStat">1.04 万</span> 元</div></div></div></div>
-<nav class="subnav" aria-label="攻略章节"><div class="wrap nav-inner"><a href="#overview" class="active">路线思路</a><a href="#itinerary">每日行程</a><a href="#transport">怎么去</a><a href="#snow">雪山攻略</a><a href="#budget">双人预算</a><a href="#checklist">出发清单</a></div></nav>
 <section class="section" id="overview"><div class="wrap"><div class="section-head"><div><div class="eyebrow">The right pace</div><h2>两座城，一座雪山。刚刚好。</h2></div></div><div class="split"><div><p class="prose">推荐 <strong>5 天 4 晚，大理 2 晚 + 丽江 2 晚</strong>。先在洱海边慢下来，再往丽江走。把玉龙雪山留在旅程后半段，最后一天轻松返深。只有 4 天假期，也有精简版。</p><div class="callout"><strong>大理走洱海西岸。</strong>古城、龙龛和喜洲顺路，下午还能回客栈休息。丽江留足一整天给雪山，第二天再飞回深圳。</div><p class="small muted">春节假期为 2027 年 2 月 5–13 日；这里建议 2 月 8 日出发、12 日返深，给回家休整留一天。具体日期仍需比较机票，不保证此窗口最便宜。<a href="https://www.forestry.gov.cn/lyj/1/szxx/20261105/695102.html" target="_blank" rel="noopener">查看放假通知</a></p></div><div class="route-box"><div class="route-title"><span>顺路走，不折返</span><span>路线示意</span></div><div class="route"><div class="place"><strong>深圳</strong><span>出发</span></div><div class="leg"></div><div class="place"><strong>大理</strong><span id="daliNights">住 2 晚</span></div><div class="leg"></div><div class="place"><strong>丽江</strong><span>住 2 晚</span></div><div class="leg"></div><div class="place"><strong>深圳</strong><span>回家</span></div></div><div class="route-sub"><span>跨城优先动车</span><span>市内打车 + 步行</span></div><p class="small muted" style="margin-top:15px">不建议全程租车。两人出行，春节停车、异地还车和雪山道路会增加成本与精力负担。</p></div></div></div></section>
-<section class="section" id="itinerary"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Your days, beautifully planned</div><h2>每天都留一点，发呆的时间。</h2><p>点选天数和日期，再点开某一天查看安排。</p></div></div><div class="plan-controls"><div class="segment" aria-label="选择行程天数"><button data-days="5" class="active" aria-pressed="true">5 天舒展版 · 推荐</button><button data-days="4" aria-pressed="false">4 天精简版</button></div><label class="date-field">出发日期<input id="startDate" type="date" value="2027-02-08" min="2027-01-01" max="2027-12-31"></label></div><div id="planNote" class="section-note">大理 2 晚 + 丽江 2 晚；雪山安排在第 4 天。</div><div class="itinerary"><div class="day-list" role="tablist" aria-label="每日行程" id="dayTabs"></div><article class="day-panel" role="tabpanel" id="dayPanel" aria-live="polite"><div class="day-heading"><h3>5 天 4 晚 · 深圳往返</h3><p>2 月 8 日抵达大理，古城散步。9 日去龙龛、才村和喜洲。10 日坐动车去丽江。11 日登玉龙雪山、游蓝月谷。12 日从丽江飞回深圳。</p><p>4 天版把洱海改为半日游，取消喜洲，当天下午乘动车前往丽江。</p></div></article></div><p class="under-note">时间均为建议安排，非已预订班次；春节路况和排队时间可能增加。若直飞大理到达较晚，首日只保留入住与晚餐。景点按钮打开高德地点搜索，可再选择导航。</p><div class="photo-band"><img src="erhai.jpg" alt="洱海傍晚的水色与远山" loading="lazy"><div><div class="eyebrow">A moment by Erhai</div><h3>不必环完一整片海。</h3><p>龙龛到才村，骑一段、停一段。<br>冬天的风景，值得慢一点看。</p></div></div></div></section>
-<section class="section" id="transport"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Spend on the experience</div><h2>把钱花在风景上，把路走顺。</h2><p>先比较含税、行李、接驳后的总价，再决定从哪个机场进出。</p></div></div><div class="travel-grid"><article class="travel-card recommended"><span class="label">首选 · 4 / 5 天都适合</span><h3>大理进，丽江出</h3><p class="routeline">深圳飞大理<br>大理动车至丽江<br>丽江飞深圳</p><p>最省时间。优先选择首日中午前后抵达、末日下午或晚间返深的航班。若相较昆明中转，两人总价只贵约 600–800 元，建议买回这半天旅行时间。</p><a class="text-link" href="https://m.ctrip.com/html5/flight/" target="_blank" rel="noopener">查询机票与退改规则</a></article><article class="travel-card"><span class="label">备选 · 仅建议 5 天使用</span><h3>昆明进，丽江出</h3><p class="routeline">深圳飞昆明<br>动车到大理<br>丽江飞深圳</p><p>大理直飞明显偏贵时再选。昆明到大理动车按约 2–2.5 小时预留；落地到火车发车建议至少留 4 小时，涵盖取行李、机场到车站及延误。首日基本是交通日。</p><a class="text-link" href="https://www.12306.cn/index/" target="_blank" rel="noopener">到 12306 查询列车</a></article><article class="travel-card"><span class="label">预算底线 · 时间换票价</span><h3>全程铁路，慎选</h3><p class="routeline">深圳北至大理<br>丽江经昆明返深</p><p>单程往往接近或超过一整天，返程还可能换乘。只有 4–5 天时，来回铁路会明显压缩游玩；若两人总预算低于 7,000 元且机票高涨，优先错开日期或减少一座城。</p></article></div><div class="transport-facts"><div class="fact"><strong>大理古城到丽江：按半天搬家安排</strong><p>列车参考约 1.5–2.5 小时，部分车次更久；近期二等座参考约 56–80 元/人。加上两端进出站、候车，酒店到酒店建议预留 4–5 小时。春节班次与票价以 12306 为准。<a href="https://trains.ctrip.com/trainbooking/dali2-lijiang/" target="_blank" rel="noopener">车次参考</a></p></div><div class="fact"><strong>最后一天，只安排丽江返深圳</strong><p>古城到机场车程建议按约 1 小时并另加堵车余量；国内航班建议提前 2 小时到机场。雪山不和离境航班放同一天；如改从昆明飞，末日需改为交通日，并留足换乘余量。</p></div></div></div></section>
-<section class="section snow-section" id="snow"><div class="wrap"><div class="section-head"><div><div class="eyebrow">The mountain day</div><h2>先订对索道，再奔赴雪山。</h2><p>想抵达雪线附近，确认购买的是「冰川公园索道」。</p></div></div><div class="split"><div><div class="snow-price"><div class="price-chip"><span>进山门票 / 人</span><strong>¥100</strong></div><span>+</span><div class="price-chip"><span>大索道 + 观光车 / 人</span><strong>约 ¥140</strong></div></div><p class="snow-sub">常见基础组合参考约 ¥240/人、两人 ¥480。140 元通常为索道 120 + 观光车 20，购买时检查包含项目，避免重复买车票；索道票价及春节政策以官方结算页为准。往返景区交通、防寒/氧气等另计。<a href="https://travelnews.qunar.com/qa_strategy/lijiang-yulong-snow-mountain-ticket-guide" target="_blank" rel="noopener">票种参考</a> · <a href="https://www.lijiang.cn/news/travel/article/172717.html" target="_blank" rel="noopener">景区票务公告</a></p><div class="callout"><strong>预约入口：</strong>微信搜索「丽江旅游集团」小程序，提前填好两人的实名信息。过往大索道常在提前 7 天的 20:00 开放预约。春节请先核对小程序公告和可选日期。<a href="https://www.ctnews.com.cn/paper/att/202506/25/380788fd-3e83-474e-b2a8-1d779f29485a.pdf" target="_blank" rel="noopener">规则出处</a></div></div><div><ul class="snow-list"><li><strong>按索道预约时段安排一整天。</strong>优先选上午段；古城至景区按约 1–1.5 小时并留春节排队余量。下午看蓝月谷，步行可游览，电瓶车按需选。</li><li><strong>4506 米已经足够震撼。</strong>上站平台约 4506 米，4680 米栈道按体力、天气和开放状态决定，不把到达最高平台作为必做任务。</li><li><strong>冬天的关键是防风。</strong>羽绒服、保暖内层、手套帽子、墨镜与防滑鞋。提前查山上风力和索道状态；现在无法预测春节当天雪况。</li></ul><details><summary>没有大索道票，或遇大风停运？</summary><p>若只是大索道无票且其他区域正常开放，可改「云杉坪 + 蓝月谷」，这属于看雪山的路线，不能替代冰川公园体验。若景区天气恶劣或整体关闭，改白沙古镇、束河慢游；到丽江前确认天气，也可在有票且适应良好的前提下调整丽江两天顺序。</p></details><details><summary>关于高海拔，出发前看这一条</summary><p>前几天休息好、少饮酒，雪山上慢走。出现头痛、恶心等不适，停止继续上升；症状加重及时下撤并求助。静息时呼吸困难、意识异常或走路不稳应立即寻求医疗救助。氧气瓶不能代替下撤或治疗；有心肺疾病等情况先咨询医生。<a href="https://wjw.beijing.gov.cn/bmfw_20143/jkzs/jksh/202407/t20240708_3740487.html" target="_blank" rel="noopener">北京卫健委科普</a></p></details></div></div></div></section>
+<div class="wrap"><div class="photo-band"><img src="erhai.jpg" alt="洱海傍晚的水色与远山" loading="lazy"><div><div class="eyebrow">A moment by Erhai</div><h3>不必环完一整片海。</h3><p>龙龛到才村，骑一段、停一段。<br>冬天的风景，值得慢一点看。</p></div></div></div><section class="section" id="transport"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Spend on the experience</div><h2>把钱花在风景上，把路走顺。</h2><p>先比较含税、行李、接驳后的总价，再决定从哪个机场进出。</p></div></div><div class="travel-grid"><article class="travel-card recommended"><span class="label">首选 · 4 / 5 天都适合</span><h3>大理进，丽江出</h3><p class="routeline">深圳飞大理<br>大理动车至丽江<br>丽江飞深圳</p><p>最省时间。优先选择首日中午前后抵达、末日下午或晚间返深的航班。若相较昆明中转，两人总价只贵约 600–800 元，建议买回这半天旅行时间。</p><a class="text-link" href="https://m.ctrip.com/html5/flight/" target="_blank" rel="noopener">查询机票与退改规则</a></article><article class="travel-card"><span class="label">备选 · 仅建议 5 天使用</span><h3>昆明进，丽江出</h3><p class="routeline">深圳飞昆明<br>动车到大理<br>丽江飞深圳</p><p>大理直飞明显偏贵时再选。昆明到大理动车按约 2–2.5 小时预留；落地到火车发车建议至少留 4 小时，涵盖取行李、机场到车站及延误。首日基本是交通日。</p><a class="text-link" href="https://www.12306.cn/index/" target="_blank" rel="noopener">到 12306 查询列车</a></article><article class="travel-card"><span class="label">预算底线 · 时间换票价</span><h3>全程铁路，慎选</h3><p class="routeline">深圳北至大理<br>丽江经昆明返深</p><p>单程往往接近或超过一整天，返程还可能换乘。只有 4–5 天时，来回铁路会明显压缩游玩；若两人总预算低于 7,000 元且机票高涨，优先错开日期或减少一座城。</p></article></div><div class="transport-facts"><div class="fact"><strong>大理古城到丽江：按半天搬家安排</strong><p>列车参考约 1.5–2.5 小时，部分车次更久；近期二等座参考约 56–80 元/人。加上两端进出站、候车，酒店到酒店建议预留 4–5 小时。春节班次与票价以 12306 为准。<a href="https://trains.ctrip.com/trainbooking/dali2-lijiang/" target="_blank" rel="noopener">车次参考</a></p></div><div class="fact"><strong>最后一天，只安排丽江返深圳</strong><p>古城到机场车程建议按约 1 小时并另加堵车余量；国内航班建议提前 2 小时到机场。雪山不和离境航班放同一天；如改从昆明飞，末日需改为交通日，并留足换乘余量。</p></div></div></div></section>
+<section class="section snow-section" id="snow"><div class="wrap"><div class="section-head"><div><div class="eyebrow">The mountain day</div><h2>先订对索道，再奔赴雪山。</h2><p>想抵达雪线附近，确认购买的是「冰川公园索道」。</p><button id="jumpIce">打开雪山路线和海拔图</button></div></div><div class="split"><div><div class="snow-price"><div class="price-chip"><span>进山门票 / 人</span><strong>¥100</strong></div><span>+</span><div class="price-chip"><span>大索道 + 观光车 / 人</span><strong>约 ¥140</strong></div></div><p class="snow-sub">常见基础组合参考约 ¥240/人、两人 ¥480。140 元通常为索道 120 + 观光车 20，购买时检查包含项目，避免重复买车票；索道票价及春节政策以官方结算页为准。往返景区交通、防寒/氧气等另计。<a href="https://travelnews.qunar.com/qa_strategy/lijiang-yulong-snow-mountain-ticket-guide" target="_blank" rel="noopener">票种参考</a> · <a href="https://www.lijiang.cn/news/travel/article/172717.html" target="_blank" rel="noopener">景区票务公告</a></p><div class="callout"><strong>预约入口：</strong>微信搜索「丽江旅游集团」小程序，提前填好两人的实名信息。过往大索道常在提前 7 天的 20:00 开放预约。春节请先核对小程序公告和可选日期。<a href="https://www.ctnews.com.cn/paper/att/202506/25/380788fd-3e83-474e-b2a8-1d779f29485a.pdf" target="_blank" rel="noopener">规则出处</a></div></div><div><ul class="snow-list"><li><strong>按索道预约时段安排一整天。</strong>优先选上午段；古城至景区按约 1–1.5 小时并留春节排队余量。下午看蓝月谷，步行可游览，电瓶车按需选。</li><li><strong>4506 米已经足够震撼。</strong>上站平台约 4506 米，4680 米栈道按体力、天气和开放状态决定，不把到达最高平台作为必做任务。</li><li><strong>冬天的关键是防风。</strong>羽绒服、保暖内层、手套帽子、墨镜与防滑鞋。提前查山上风力和索道状态；现在无法预测春节当天雪况。</li></ul><details><summary>没有大索道票，或遇大风停运？</summary><p>若只是大索道无票且其他区域正常开放，可改「云杉坪 + 蓝月谷」，这属于看雪山的路线，不能替代冰川公园体验。若景区天气恶劣或整体关闭，改白沙古镇、束河慢游；到丽江前确认天气，也可在有票且适应良好的前提下调整丽江两天顺序。</p></details><details><summary>关于高海拔，出发前看这一条</summary><p>前几天休息好、少饮酒，雪山上慢走。出现头痛、恶心等不适，停止继续上升；症状加重及时下撤并求助。静息时呼吸困难、意识异常或走路不稳应立即寻求医疗救助。氧气瓶不能代替下撤或治疗；有心肺疾病等情况先咨询医生。<a href="https://wjw.beijing.gov.cn/bmfw_20143/jkzs/jksh/202407/t20240708_3740487.html" target="_blank" rel="noopener">北京卫健委科普</a></p></details></div></div></div></section>
 <section class="section" id="budget"><div class="wrap"><div class="section-head"><div><div class="eyebrow">A budget for two</div><h2>两个人，一本算得清的手账。</h2><p>所有金额为人民币、双人合计；机票输入每人往返总额，酒店按一间房。</p></div></div><div class="budget-layout"><div class="budget-controls"><div class="preset-buttons" aria-label="预算档位"><button data-preset="save">精打细算</button><button data-preset="value" class="active">性价比优先</button><button data-preset="comfort">住得舒服</button></div><div class="budget-row"><label for="air">每人往返机票<span>去程 + 回程，含税与所需行李</span></label><div class="number-wrap">¥<input id="air" type="number" min="0" max="50000" step="100" value="2400" inputmode="decimal"></div></div><div class="budget-row"><label for="hotel">每间房 / 晚<span>两人同住 1 间，自动按晚数计算</span></label><div class="number-wrap">¥<input id="hotel" type="number" min="0" max="10000" step="50" value="420" inputmode="decimal"></div></div><div class="budget-row"><label for="food">两人餐饮 / 天<span>正餐、小吃与咖啡</span></label><div class="number-wrap">¥<input id="food" type="number" min="0" max="5000" step="20" value="240" inputmode="decimal"></div></div><div class="budget-row"><label for="rail">两人跨城铁路 / 全程<span>默认大理至丽江；经昆明需加计</span></label><div class="number-wrap">¥<input id="rail" type="number" min="0" max="10000" step="20" value="160" inputmode="decimal"></div></div><div class="budget-row"><label for="local">两人接驳交通 / 全程<span>含深圳及云南机场、车站、洱海、雪山</span></label><div class="number-wrap">¥<input id="local" type="number" min="0" max="10000" step="50" value="900" inputmode="decimal"></div></div><div class="budget-row"><label for="tickets">两人门票 / 全程<span>默认雪山基础组合；其他项目自行加计</span></label><div class="number-wrap">¥<input id="tickets" type="number" min="0" max="10000" step="20" value="480" inputmode="decimal"></div></div><div class="budget-row"><label for="supplies">两人杂费 / 全程<span>骑行、防寒/氧气、保险等预留</span></label><div class="number-wrap">¥<input id="supplies" type="number" min="0" max="10000" step="20" value="200" inputmode="decimal"></div></div><p class="small muted">这些是规划输入，不是抓取的实时机酒报价。春节可能超出预算，确认日期后用实际价格替换；预设不含购物、摄影套餐和演出。</p></div><aside class="budget-result" aria-live="polite"><div class="eyebrow">Our travel budget</div><div class="budget-total" id="total">¥10,362</div><p class="small" id="perPerson">两人 5 天 4 晚 · 人均约 ¥5,181</p><div class="mini-bars" aria-hidden="true" id="budgetBars"></div><div class="cost-breakdown" id="breakdown"></div><p class="small">已包含 <strong>10% 机动金</strong>。它用于价格波动和临时接驳，不代表封顶价。</p><p class="small divider" id="budgetAdvice">预算有限时，先比较机票日期，再挑古城边缘住宿。</p></aside></div><div class="callout warm"><strong>两个人最值得省的三笔：</strong>古城边缘住有暖气或空调的房间；洱海选半日/一日海西路线；雪山买清楚列明项目的票或正规纯玩服务。低价团若含购物、索道不符或退改不清，通常不划算。</div></div></section>
 <section class="section" id="stay"><div class="wrap"><div class="section-head"><div><div class="eyebrow">A warm bed & a good meal</div><h2>住得方便，吃得热乎。</h2></div></div><div class="stay-grid"><article class="stay-card"><div class="stay-top"><h3>大理 · 古城东门 / 南门周边</h3><span id="stayDali">2 晚</span></div><p>找能打车到门口、步行进古城的客栈。比一线海景房更适合控制总预算，也方便第二天去洱海与转场车站。春节按 <strong>¥300–550 / 间夜</strong>作为比价目标，非已核实房源。</p><p class="food-line"><strong>这几样可以试：</strong>饵丝、烤乳扇、喜洲粑粑、白族家常菜。两人正餐先点 2 菜 1 主食，景区小吃先确认标价。</p><a class="text-link" data-map="大理古城东门" data-city="大理">查看住宿区域</a></article><article class="stay-card"><div class="stay-top"><h3>丽江 · 古城南门 / 忠义市场周边</h3><span>2 晚</span></div><p>优先安静、热水稳定、车辆能接近的住处，避免拉行李走很长石板路。雪山前一晚尤其看近期隔音评价。春节同样先按 <strong>¥300–550 / 间夜</strong>比价，暖气和可退规则比网红浴缸实用。</p><p class="food-line"><strong>这一晚吃点暖的：</strong>腊排骨锅、土鸡锅、纳西家常菜。两人锅物先问锅底、配菜与最低消费；野生菌仅选正规店、充分煮熟。</p><a class="text-link" data-map="丽江忠义市场" data-city="丽江">查看住宿区域</a></article></div><p class="under-note">住宿建议是区域选择，未替你们锁定具体酒店或房价。确认保暖设施、热水时段、夜间噪声、春节加价、入住人数与退改截止时间后再下单。</p></div></section>
 <section class="section" id="checklist"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Before we go</div><h2>出发前，把这些小事做完。</h2><p>勾选会保存在当前浏览器；微信和其他浏览器之间不会自动同步。</p></div></div><div class="check-layout"><div class="check-panel"><div class="check-top"><h3>我们的出发清单</h3><span id="checkCount">0 / 8 已完成</span></div><div class="progress"><span id="checkProgress" style="width:0"></span></div><div id="checks"></div></div><div><div class="reminder"><b>现在</b><div><strong>先锁定路线，再订可退住宿</strong><p>同时查「深圳到大理 + 丽江到深圳」与昆明进的总价，确认航班时刻能承接行程；不只比较裸票价。</p></div></div><div class="reminder"><b>铁路</b><div><strong>提前 15 天（含当日）关注起售</strong><p id="railReminder">按所选行程计算铁路购票日期。</p><a class="map-inline" href="https://help.12306.cn/cms/answer/h5/001531826595438842083440b580b2e0" target="_blank" rel="noopener">12306 预售期说明</a></div></div><div class="reminder"><b>雪山</b><div><strong>提前实名，关注 7 天预售窗口</strong><p id="snowReminder">按所选行程计算雪山日期。</p><p>预约规则可能调整，以「丽江旅游集团」小程序为准；页面只展示提醒日期，不会自动抢票或发通知。</p></div></div><div class="reminder"><b>前 1–3 天</b><div><strong>查风力、道路和索道运行公告</strong><p>确认接送地点、当日营业时间；下载机酒订单、联系人和地图截图，便于网络较弱时查看。</p></div></div></div></div><div class="source-box"><details><summary>信息来源与更新说明 · 2026.12.10 核对</summary><p style="margin-top:15px">路线顺序、游览时间和机酒预算是本攻略的规划建议；以下来源用于核对假期、票务、铁路和景区规则。页面不会自动更新价格或天气。图片为目的地风景参考，非春节实时景象。</p><div class="source-list"><a href="https://www.forestry.gov.cn/lyj/1/szxx/20261105/695102.html" target="_blank" rel="noopener">中国政府网转载：2027 年节假日通知</a><a href="https://www.lijiang.cn/news/travel/article/172717.html" target="_blank" rel="noopener">丽江网：玉龙雪山景区票务公告</a><a href="https://www.ctnews.com.cn/paper/att/202506/25/380788fd-3e83-474e-b2a8-1d779f29485a.pdf" target="_blank" rel="noopener">中国旅游报：索道预约规则（2025.06.25）</a><a href="https://travelnews.qunar.com/qa_strategy/lijiang-yulong-snow-mountain-ticket-guide" target="_blank" rel="noopener">去哪儿：索道组合费用参考（非官方结算价）</a><a href="https://help.12306.cn/cms/answer/h5/001531826595438842083440b580b2e0" target="_blank" rel="noopener">12306：车票预售期说明</a><a href="https://trains.ctrip.com/trainbooking/dali2-lijiang/" target="_blank" rel="noopener">携程：大理至丽江列车参考</a><a href="https://www.thepaper.cn/newsDetail_forward_27836682" target="_blank" rel="noopener">澎湃：洱海生态廊道车辆管理说明</a><a href="https://wjw.beijing.gov.cn/bmfw_20143/jkzs/jksh/202407/t20240708_3740487.html" target="_blank" rel="noopener">北京卫健委：高原病科普</a></div><p class="credits">照片：<a href="https://commons.wikimedia.org/wiki/File:Jade_Dragon_Snow_Mountain_(50830457312).jpg" target="_blank" rel="noopener">玉龙雪山 © Rod Waddington</a>（<a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener">CC BY-SA 2.0</a>）；<a href="https://commons.wikimedia.org/wiki/File:Erhai%EF%BC%8Coriginal_one.jpg" target="_blank" rel="noopener">洱海 © Olithehandsome</a>（<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>）。图片用于适配裁切、尺寸压缩及叠加遮罩；相应图片改编沿用原许可。</p></details></div></div></section>
 <noscript><div class="wrap nojs">请启用 JavaScript 查看每日行程、预算与清单。推荐 5 天：D1 深圳飞大理、古城；D2 洱海海西与喜洲；D3 动车至丽江、古城；D4 玉龙雪山与蓝月谷；D5 丽江飞深圳。双人规划预算约 1 万元，需按实际机酒报价调整。</div></noscript>
 </main>
 <footer class="footer"><div class="wrap footer-inner"><div><h3>山海之间，留一点时间给彼此。</h3><p>2027 大理 · 丽江双人春节攻略 / 深圳往返<br>独立旅行规划 · 机酒、门票均未代订</p></div><button class="btn" data-share><svg class="icon"><use href="#i-share"/></svg>把攻略发给同行的人</button></div></footer>
-<nav class="mobile-nav" aria-label="快捷工具"><a href="#itinerary"><svg class="icon"><use href="#i-route"/></svg>行程</a><a href="#snow"><svg class="icon"><use href="#i-mountain"/></svg>雪山</a><a href="#budget"><svg class="icon"><use href="#i-wallet"/></svg>预算</a><a href="#checklist"><svg class="icon"><use href="#i-check"/></svg>清单</a><button data-share><svg class="icon"><use href="#i-share"/></svg>分享</button></nav>
+<nav class="mobile-nav" aria-label="快捷工具"><a href="#itinerary"><svg class="icon"><use href="#i-route"/></svg>地图</a><a href="#snow"><svg class="icon"><use href="#i-mountain"/></svg>雪山</a><a href="#budget"><svg class="icon"><use href="#i-wallet"/></svg>预算</a><a href="#checklist"><svg class="icon"><use href="#i-check"/></svg>清单</a><button data-share><svg class="icon"><use href="#i-share"/></svg>分享</button></nav>
 <div id="toast" class="toast" role="status"></div>
-<div id="shareModal" class="modal-overlay" hidden><div class="modal" role="dialog" aria-modal="true" aria-labelledby="shareTitle"><h3 id="shareTitle">把这场旅行，分享给同行人</h3><p>复制下方网址，发到微信聊天。也可以在微信右上角点「···」，转发给朋友或收藏。</p><input id="shareUrl" readonly aria-label="攻略分享链接"><p style="font-size:14px;margin:14px 0 2px">2 月 8 日出发的推荐版　<a style="font-weight:650;text-decoration:underline;color:#18685c" href="poster.png">行程长图</a>　<a style="font-weight:650;text-decoration:underline;color:#18685c" href="guide.pdf">手机 PDF</a></p><div class="modal-actions"><button class="btn" id="copyLink">复制链接</button><button class="btn outline" id="closeShare">关闭</button></div><p class="note">链接保留所选日期和天数。预算修改和清单仅保存在本机。</p></div></div>
-<script>'use strict';
+<div id="shareModal" class="modal-overlay" hidden><div class="modal" role="dialog" aria-modal="true" aria-labelledby="shareTitle"><h3 id="shareTitle">把这场旅行，分享给同行人</h3><p>复制下方网址，发到微信聊天。也可以在微信右上角点「···」，转发给朋友或收藏。</p><input id="shareUrl" readonly aria-label="攻略分享链接"><p style="font-size:14px;margin:14px 0 2px">2 月 8 日出发的推荐版　<a style="font-weight:650;text-decoration:underline;color:#18685c" href="poster.png">行程长图</a>　<a style="font-weight:650;text-decoration:underline;color:#18685c" href="guide.pdf">手机 PDF</a></p><div class="modal-actions"><button class="btn" id="copyLink">复制链接</button><button class="btn outline" id="closeShare">关闭</button></div><p class="note">链接保留日期、天数和选中的站点。预算修改和清单仅保存在本机。</p></div></div>
+<script>
+'use strict';
 const $ = id => document.getElementById(id);
 const pin = '<svg class="icon"><use href="#i-pin"/></svg>';
 const baseDays = {
  arrival:{label:'初见大理',title:'抵达大理，把步调慢下来',area:'DALI · ARRIVAL',desc:'飞机落地后，不安排高强度活动。',sleep:'大理古城周边',eat:'饵丝 / 白族家常菜',stops:[['上午','深圳出发，飞往大理','优先中午前后抵达的直飞。航班到达时刻未确定，建议按落地后 1.5–2 小时抵达住宿来预留。','大理凤仪机场','大理'],['14:30','入住，吃一碗热饵丝','客栈选东门或南门周边、车辆能接近的位置。休息补水，下午只慢慢逛。','大理古城东门','大理'],['16:00','人民路、洋人街，随意走走','拍白墙灰瓦和古城街景，喜欢的小店进去坐坐。初到高原避免赶路、饮酒和熬夜。','大理古城人民路','大理'],['18:30','一顿家常菜，早点休息','不要把抵达日安排成洱海环湖日；晚到就直接入住吃饭，古城可在次日出发前简短补逛。','大理古城南门','大理']]},
  lake:{label:'洱海慢时光',title:'洱海的风，喜洲的烟火',area:'DALI · ERHAI',desc:'沿海西一侧走，留出骑行和咖啡时间。',sleep:'大理原酒店',eat:'喜洲粑粑 / 乳扇 / 家常菜',stops:[['08:00','龙龛码头，看冬日晨光','想看日出请前一晚查当天日出时间与云量，适当提早到；怕冷也可 9 点后出门。','大理龙龛码头','大理'],['09:30','龙龛至才村，轻松骑一段','按体力选择 1–2 小时，不追求里程。租车先问计费、归还点；外租电动车不能默认进入生态廊道，以现场管理为准。','大理才村码头','大理'],['12:30','打车去喜洲，午餐和小巷','与司机确认上车点和费用。吃粑粑、看白族建筑，冬季田野并非夏季稻田，不把“绿色麦田”当必见项目。','大理喜洲古镇','大理'],['16:00','回古城，喝咖啡或自由闲逛','下午不再跨湖赶双廊。遇大风可减少骑行、增加喜洲街巷与室内休息。','大理古城','大理']]},
- transfer:{label:'转场丽江',title:'坐上列车，走进丽江的灯火',area:'DALI TO LIJIANG',desc:'两家酒店之间预留 4–5 小时，下午按到达时间取舍。',sleep:'丽江古城南门周边',eat:'纳西家常菜 / 腊排骨锅',stops:[['08:30','早餐、退房，前往大理站','古城到车站按约 1 小时并加节日堵车余量，再预留候车安检；依实际车次倒推出发。','大理站','大理'],['上午','大理乘动车至丽江','选上午合适车次；列车约 1.5–2.5 小时，部分更久。不是大理古城站，提前核对出发车站。','丽江站','丽江'],['14:00','入住，轻逛古城','到得早、精神好，可额外选白沙古镇；若转场延误，则只留古城。不为打卡挤占休息。','丽江古城','丽江'],['18:00','热锅晚餐，确认明天雪山安排','核对大索道预约时段、景区公告和接送集合点，备好防寒装备并早点休息。','丽江忠义市场','丽江']]},
+ transfer:{label:'转场丽江',title:'坐上列车，走进丽江的灯火',area:'DALI TO LIJIANG',desc:'两家酒店之间预留 4–5 小时，下午按到达时间取舍。',sleep:'丽江古城南门周边',eat:'纳西家常菜 / 腊排骨锅',stops:[['08:30','退房，前往大理站','古城到车站按约 1 小时并加节日堵车余量，再预留候车安检；依实际车次倒推出发。','大理站','大理'],['上午','大理乘动车至丽江','选上午合适车次；列车约 1.5–2.5 小时，部分更久。不是大理古城站，提前核对出发车站。','丽江站','丽江'],['13:30','入住，轻逛古城','到得早、精神好，可额外选白沙古镇；若转场延误，则只留古城。不为打卡挤占休息。','丽江古城','丽江'],['18:00','热锅晚餐，确认明天雪山安排','核对大索道预约时段、景区公告和接送集合点，备好防寒装备并早点休息。','丽江忠义市场','丽江']]},
  compact:{label:'洱海与丽江',title:'半日洱海，午后转场丽江',area:'DALI TO LIJIANG',desc:'4 天版删去喜洲，保留洱海与两晚丽江。',sleep:'丽江古城南门周边',eat:'饵丝 / 纳西家常菜',stops:[['08:30','龙龛或才村，二选一看湖','行李先寄存在客栈。散步或短程骑行 1–1.5 小时，不做喜洲与双廊的往返。','大理龙龛码头','大理'],['11:30','回客栈取行李，午餐、去车站','按所订车次倒推，春节预留市内堵车与安检时间；避免边玩边追车。','大理站','大理'],['下午','动车到丽江，办理入住','需选择能在傍晚前后抵达的可售车次。全程酒店到酒店预留 4–5 小时，若当日车次不合适，缩短洱海停留。','丽江站','丽江'],['18:30','古城夜景，早点休息','雪山安排在明天；核对票务、接送地点，不安排夜间酒吧行程。','丽江古城','丽江']]},
- snow:{label:'奔赴玉龙',title:'玉龙雪山与蓝月谷的一天',area:'LIJIANG · JADE DRAGON',desc:'以下按上午索道举例，实际顺序服从预约时段和天气。',sleep:'丽江原酒店',eat:'便携午餐 / 晚餐热锅',stops:[['07:00','从丽江出发，前往雪山','这是建议出发时间；依预约段倒推，给车程、入园和换乘排队留余量。打车/正规拼车提前确认返程，不接受强制购物。','玉龙雪山甘海子游客中心','丽江'],['上午','冰川公园索道，慢慢看雪山','到达 4506 米平台后先观察身体状态；4680 米栈道按开放情况和体力自选。出现不适停止上升，不为拍照硬撑。','玉龙雪山冰川公园','丽江'],['13:30','下山后，蓝月谷走一段','时间随排队情况顺延。沿步道看湖水和雪山背景；电瓶车自愿，体力允许可步行。光线、天气决定水色。','蓝月谷','丽江'],['16:30','返回丽江，吃顿热饭','春节返程可能拥堵。当天不接航班，晚间自由活动或直接休息。','丽江古城南门','丽江']]},
+ snow:{label:'奔赴玉龙',title:'玉龙雪山与蓝月谷的一天',area:'LIJIANG · JADE DRAGON',desc:'按上午索道举例，以预约时段、分流和天气为准。',sleep:'丽江原酒店',eat:'便携午餐 / 晚餐热锅',stops:[['07:00','从丽江出发，前往雪山','这是建议出发时间；依预约段倒推，给车程、入园和换乘排队留余量。打车/正规拼车提前确认返程，不接受强制购物。','玉龙雪山甘海子游客中心','丽江'],['上午','冰川公园索道，慢慢看雪山','到达 4506 米平台后先观察身体状态；4680 米栈道按开放情况和体力自选。出现不适停止上升，不为拍照硬撑。','玉龙雪山冰川公园','丽江'],['13:30','下山后，蓝月谷走一段','时间随排队情况顺延。沿步道看湖水和雪山背景；电瓶车自愿，体力允许可步行。光线、天气决定水色。','蓝月谷','丽江'],['16:30','返回丽江，吃顿热饭','春节返程可能拥堵。当天不接航班，晚间自由活动或直接休息。','丽江古城南门','丽江']]},
  home:{label:'带着风景回家',title:'再吃一顿早餐，回深圳',area:'LIJIANG TO SHENZHEN',desc:'返程独立留一天，不赌雪山排队和索道停运。',sleep:'回到深圳',eat:'古城早餐 / 按航班用餐',stops:[['上午','古城早餐，补拍喜欢的街角','下午或晚班机可轻松散步、买少量伴手礼。若早班机，直接退房出发，不再增加景点。','丽江古城','丽江'],['按航班','退房，前往丽江三义机场','机场接驳建议按约 1 小时再加春节堵车余量，并提前 2 小时到机场；不安排跨城游览。','丽江三义国际机场','丽江'],['下午 / 晚','丽江飞深圳，完成旅程','以实际航班为准。提前检查托运行李与返深地面交通，落地后给自己留一点休整时间。','深圳宝安国际机场','深圳']]}
 };
 const plans={5:['arrival','lake','transfer','snow','home'],4:['arrival','compact','snow','home']};
@@ -67,7 +224,6 @@ function money(n){return '¥'+Math.round(n).toLocaleString('zh-CN')}
 function mapURL(name,city){return 'https://uri.amap.com/search?keyword='+encodeURIComponent(name)+'&city='+encodeURIComponent(city)+'&view=map&src=yunnan-guide&callnative=0'}
 function getCosts(){return costIds.map(id=>{let n=Number($(id).value);return Number.isFinite(n)?Math.max(0,Math.min(Number($(id).max),n)):0})}
 function persist(){try{localStorage.setItem(storageKey,JSON.stringify({days,start,preset,checks,costs:getCosts()}))}catch(e){}}
-function updateQuery(){try{if(location.protocol==='file:')return;const u=new URL(location.href);if(days===5&&start==='2027-02-08'){u.searchParams.delete('days');u.searchParams.delete('date')}else{u.searchParams.set('days',days);u.searchParams.set('date',start)}if(u.href!==location.href)history.replaceState(null,'',u.pathname+u.search+u.hash)}catch(e){}}
 function renderDays(){
  $('startDate').value=start;
  document.querySelectorAll('[data-days]').forEach(b=>{b.classList.toggle('active',+b.dataset.days===days);b.setAttribute('aria-pressed',String(+b.dataset.days===days))});
@@ -75,15 +231,14 @@ function renderDays(){
  $('daliNights').textContent='住 '+(days-3)+' 晚';$('stayDali').textContent=(days-3)+' 晚';
  const isHoliday=start>='2027-02-05'&&addDate(days-1)<=new Date('2027-02-13T23:59:59');
  $('planNote').textContent=(days===5?'大理 2 晚 + 丽江 2 晚；雪山安排在第 4 天。':'大理 1 晚 + 丽江 2 晚；删去喜洲，雪山安排在第 3 天。')+(!isHoliday?' 当前日期含春节假期以外的日子，请核对请假安排。':'');
- $('dayTabs').innerHTML=plans[days].map((id,i)=>'<button type="button" id="tab'+i+'" class="day-tab '+(i===selectedDay?'active':'')+'" role="tab" aria-controls="dayPanel" aria-selected="'+(i===selectedDay)+'" data-day="'+i+'"><span class="day-number"><small>DAY</small>0'+(i+1)+'</span><span><strong>'+baseDays[id].label+'</strong><span class="date">'+fmt(addDate(i))+' · '+(i===days-1?'返深圳':i<days-3?'大理':'丽江')+'</span></span></button>').join('');
- renderDay();
+ resetAtlas(!initialized);initialized=true;
  const trainIndex=days===5?2:1,snowIndex=days-2;
  $('railReminder').textContent=fmt(addDate(trainIndex),true)+'乘坐大理至丽江列车，按当前规则可从 '+fmt(addDate(trainIndex-14))+' 关注起售，具体时刻在 12306 查询。';
  $('snowReminder').textContent='计划 '+fmt(addDate(snowIndex),true)+' 上雪山，建议从 '+fmt(addDate(snowIndex-7))+' 晚起关注预售，并以小程序实际可选日期为准。';
- updateQuery();calculate();persist();
+ calculate();persist();
 }
 function renderDay(){const d=baseDays[plans[days][selectedDay]];
- $('dayPanel').setAttribute('aria-labelledby','tab'+selectedDay);
+
  $('dayPanel').innerHTML='<div class="day-heading"><div class="eyebrow">'+d.area+' · DAY '+(selectedDay+1)+'</div><h3>'+d.title+'</h3><p>'+d.desc+'</p></div><div class="timeline">'+d.stops.map(s=>'<div class="stop"><time>'+s[0]+'</time><div class="stop-content"><h4>'+s[1]+'</h4><p>'+s[2]+'</p><a class="map-link" href="'+mapURL(s[3],s[4])+'" target="_blank" rel="noopener">'+pin+'查看地点</a></div></div>').join('')+'</div><div class="day-footer"><span>今晚住 · '+d.sleep+'</span><span>吃什么 · '+d.eat+'</span></div>';
  document.querySelectorAll('[data-day]').forEach(b=>{const active=+b.dataset.day===selectedDay;b.classList.toggle('active',active);b.setAttribute('aria-selected',String(active))});
 }
@@ -99,7 +254,7 @@ function renderChecks(){$('checks').innerHTML=checkLabels.map((s,i)=>'<label cla
 function updateCheckCount(){const n=checks.filter(i=>i>=0&&i<8).length;$('checkCount').textContent=n+' / 8 已完成';$('checkProgress').style.width=(n/8*100)+'%';persist()}
 let toastTimer;function toast(text){$('toast').textContent=text;$('toast').classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').classList.remove('show'),3200)}
 let previousFocus;
-function share(){previousFocus=document.activeElement;const u=new URL(location.protocol==='file:'?'https://z-voluntad.github.io/guides/yunnan-2027/':location.href);u.hash='';u.search='';if(days!==5||start!=='2027-02-08'){u.searchParams.set('days',days);u.searchParams.set('date',start);}$('shareUrl').value=u.href;$('shareModal').hidden=false;$('copyLink').focus();document.body.style.overflow='hidden'}
+function share(){pauseTrip();previousFocus=document.activeElement;const u=routeURL(location.protocol==='file:'?'https://z-voluntad.github.io/guides/yunnan-2027/':location.href);$('shareUrl').value=u.href;$('shareModal').hidden=false;$('copyLink').focus();document.body.style.overflow='hidden'}
 function closeShare(){$('shareModal').hidden=true;document.body.style.overflow='';if(previousFocus)previousFocus.focus()}
 async function copyLink(){const text=$('shareUrl').value;let ok=false;if(navigator.clipboard&&window.isSecureContext){try{await navigator.clipboard.writeText(text);ok=true}catch(e){}}if(!ok){$('shareUrl').focus();$('shareUrl').select();try{ok=document.execCommand('copy')}catch(e){}}toast(ok?'链接已复制，可以发到微信了':'请长按上方链接，选择复制');}
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.hasAttribute('data-days')){const next=+b.dataset.days;if(next!==days){const old=days;days=next;selectedDay=Math.min(selectedDay,days-1);$('local').value=Math.max(0,Number($('local').value)+(days-old)*80);renderDays()}}if(b.hasAttribute('data-day')){selectedDay=+b.dataset.day;renderDay()}if(b.hasAttribute('data-preset')){preset=b.dataset.preset;presets[preset].forEach((n,i)=>$(costIds[i]).value=i===4?n-(5-days)*80:n);calculate()}if(b.hasAttribute('data-share'))share()});
@@ -109,8 +264,317 @@ $('startDate').addEventListener('change',()=>{if(validDate($('startDate').value)
 $('checks').addEventListener('change',e=>{if(e.target.hasAttribute('data-check')){const n=+e.target.dataset.check;checks=checks.filter(x=>x!==n);if(e.target.checked)checks.push(n);updateCheckCount()}});
 $('copyLink').addEventListener('click',copyLink);$('closeShare').addEventListener('click',closeShare);$('shareModal').addEventListener('click',e=>{if(e.target===$('shareModal'))closeShare()});
 document.addEventListener('keydown',e=>{if(!$('shareModal').hidden){if(e.key==='Escape')closeShare();if(e.key==='Tab'){const first=$('shareUrl'),last=$('closeShare');if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}}}else if(e.target.matches('[data-day]')&&['ArrowRight','ArrowLeft','ArrowDown','ArrowUp','Home','End'].includes(e.key)){e.preventDefault();selectedDay=e.key==='Home'?0:e.key==='End'?days-1:(selectedDay+(['ArrowRight','ArrowDown'].includes(e.key)?1:-1)+days)%days;renderDay();$('tab'+selectedDay).focus()}});
-if(Array.isArray(saved.costs)&&saved.costs.length===7){saved.costs.forEach((n,i)=>{if(Number.isFinite(n)&&n>=0)$(costIds[i]).value=Math.min(n,Number($(costIds[i]).max))})}else $('local').value=days===4?820:900;
+let initialized=false;
+// Representative WGS84 points, including the valley, both cableway terminals and the upper boardwalk.
+const places={
+ sz:['深圳宝安机场',113.81,22.64,5,'深圳宝安国际机场','深圳'],
+ dlu:['大理机场',100.319,25.65,2150,'大理凤仪机场','大理'],
+ dali:['大理古城',100.169413,25.699642,2050,'大理古城洱海门','大理'],
+ south:['古城南门',100.161,25.6889,2050,'大理古城南门','大理'],
+ long:['龙龛码头',100.205,25.692,1975,'龙龛码头','大理'],
+ cai:['才村码头',100.192614,25.721644,1975,'才村码头','大理'],
+ xi:['喜洲古镇',100.130897,25.856134,1980,'喜洲古镇四方街','大理'],
+ dz:['大理站',100.248522,25.591946,1980,'大理站','大理'],
+ lz:['丽江站',100.25121,26.814328,2400,'丽江站','丽江'],
+ lj:['丽江古城',100.2345,26.870205,2400,'丽江古城忠义市场','丽江'],
+ gan:['甘海子',100.257121,27.10132,3100,'玉龙雪山甘海子','丽江'],
+ down:['索道下站',100.224527,27.112957,3356,'冰川公园索道下部站','丽江'],
+ up:['索道上站',100.199706,27.104815,4506,'玉龙雪山冰川公园索道上部站','丽江'],
+ peak:['步行观景台',100.196149,27.104729,4680,'玉龙雪山4680米观景台','丽江'],
+ blue:['蓝月谷',100.241929,27.129377,2900,'玉龙雪山蓝月谷','丽江'],
+ ljg:['三义机场',100.247728,26.668946,2240,'丽江三义国际机场','丽江']
+};
+// Times form an example schedule, never live or bookable transport times.
+const legs={
+ arrival:[
+  ['sz','09:00','从深圳出发','西北飞往大理。按实际航班倒推到机场的时间，酒店提前约好接机点。'],
+  ['dlu','12:00','航班抵达','取行李后从洱海南侧绕行去古城。给接机、堵车和入住合计留约 2 小时。'],
+  ['dali','14:30','接机 · 入住','选洱海门附近能叫到车的位置。先休息，下午沿人民路慢慢逛。'],
+  ['south','18:30','古城散步','往南门走，吃一顿白族家常菜，今晚住大理。晚到就跳过散步。']
+ ],
+ lake:[
+  ['dali','07:30','古城出发','往东去龙龛。想看日出，前一晚按日出时间、路况和天气提前出门。'],
+  ['long','08:00','打车到湖边','沿洱海西岸往北，先确认租车和异地还车规则。'],
+  ['cai','09:30','向北骑行','边骑边停，风大改散步。从才村的可上车点打车去喜洲。'],
+  ['xi','12:30','喜洲午饭','去四方街附近吃喜洲粑粑，看白族院落。回程沿西岸向南，不再跨湖赶双廊。'],
+  ['dali','16:00','回古城','留出喝咖啡和收行李的时间，第二天从大理站出发。']
+ ],
+ transfer:[
+  ['dali','08:30','从古城退房','往南去大理站。春节先算路况和进站安检，再决定离开客栈的时间。'],
+  ['dz','10:15','动车出发示例','在大理站乘车。选能在中午前后到丽江的车次，以 12306 为准。'],
+  ['lz','12:30','抵达丽江站','出站往北去丽江古城。两地住宿之间按约 4–5 小时规划，堵车时多留些时间。'],
+  ['lj','13:30','入住古城南侧','入住后逛忠义市场。晚饭前确认次日入园凭证、索道时段和接送地点。']
+ ],
+ compact:[
+  ['dali','08:00','先寄存行李','把洱海缩为半天，放弃喜洲。先去龙龛散步。'],
+  ['long','08:30','早上看洱海','看湖约 1–1.5 小时。按下午车次倒推取行李的时间。'],
+  ['dali','11:30','返回取行李','午饭后向南去大理站，预留堵车和进站的时间。'],
+  ['dz','14:00','动车出发示例','选下午开往丽江的动车，示例时间请用 12306 的实际车次替换。'],
+  ['lz','16:15','抵达丽江站','往北进古城，行李多就约到古城外的上车点。'],
+  ['lj','17:15','入住丽江','吃过晚饭核对索道票和接送集合点，早点休息。']
+ ],
+ snow:[
+  ['lj','07:00','从丽江向北','按索道预约时段倒排，给进山、候车和安检留余量。遇分流时按白沙新游客中心指引换乘。'],
+  ['gan','08:30','甘海子换乘','按当日通知找到冰川公园索道乘车点。这里与白沙新游客中心是两处地点。'],
+  ['down','09:30','景区车到下站','在这里候乘冰川公园大索道。上、下站垂直相差 1,150 米，时间包含排队。'],
+  ['up','10:15','乘大索道上山','先在 4,506 米平台停留，观察身体状态。可以在这里结束上行，坐索道原路下山。'],
+  ['down','12:15','索道下行','回到下站后，按现场指示换乘景区交通去蓝月谷。若排队较久，缩短下午游览。'],
+  ['blue','13:30','沿湖慢走','沿谷地步道选一小段，量力而行。与司机核实下山集合点和末班车。'],
+  ['gan','16:30','集合返程','按实际接驳线路返回集合点。若当天改在白沙换乘，跟随景区安排。'],
+  ['lj','18:00','往南回丽江','今晚继续住丽江。春节道路易堵，不在当天衔接返深航班。']
+ ],
+ home:[
+  ['lj','10:00','从古城向南','按下午航班举例。乘车去丽江三义机场，另留节日堵车余量。'],
+  ['ljg','11:30','到达机场','尽量在起飞前至少 2 小时抵达机场。早班机直接退房出发。'],
+  ['sz','16:30','飞回深圳','到达时间按航班调整。图上标记的是机场海拔，不含机舱或巡航高度。']
+ ]
+};
+const extraWalk=['peak','11:00','可选 · 步行上行','从上站再升 174 米。仅在栈道开放且身体适应时考虑，需沿原路回到上站乘索道。'];
+const tabNames={arrival:'大理',lake:'洱海',transfer:'丽江',compact:'转场',snow:'雪山',home:'返深'};
+const routes={
+ arrival:['深圳飞大理，入住古城','向西北飞抵大理，再绕洱海南端进古城。'],
+ lake:['沿洱海西岸向北','龙龛至才村骑行，坐车去喜洲，下午折返。'],
+ transfer:['从大理坐动车向北','大理站至丽江站，出站后往北去古城。'],
+ compact:['上午看湖，下午坐动车','取消喜洲，午饭前取行李，下午进丽江。'],
+ snow:['玉龙雪山与蓝月谷','先向北进山，乘索道往西上行，下山后往东北去蓝月谷。'],
+ home:['从丽江飞回深圳','向南去三义机场，搭机向东南返回深圳。']
+};
+const maps={"all": {"src": "relief-all.webp", "height": 205, "km": 25, "bbox": [0.7749810067, 0.4212569887, 0.7816023267, 0.4269650232]}, "lake": {"src": "relief-lake.webp", "height": 43, "km": 5, "bbox": [0.7776452415, 0.425379661, 0.7790269807, 0.4265708155]}, "hill": {"src": "relief-hill.webp", "height": 38.5, "km": 5, "bbox": [0.7777747173, 0.4215671011, 0.7790252827, 0.4226451747]}, "ice": {"src": "relief-ice.webp", "height": 13.5, "km": 1, "bbox": [0.7782138301, 0.4215208081, 0.7786528366, 0.421899262]}, "town": {"src": "relief-town.webp", "height": 40, "km": 5, "bbox": [0.7777210345, 0.4222167147, 0.7790178544, 0.4233346629]}};
+const point=(id,m)=>{
+ const [,lon,lat]=places[id],[w,n,e,s]=maps[m].bbox;
+ return [((lon+180)/360-w)*348/(e-w),((1-Math.asinh(Math.tan(lat*Math.PI/180))/Math.PI)/2-n)*300/(s-n)];
+};
+let view=plans[days].includes(query.get('day'))?query.get('day'):'all',walk=query.get('walk')==='1',idx=0,rows=[],playing=0,focusMap='',zoom=1;
+const initialStop={all:1,arrival:1,lake:1,transfer:1,compact:1,snow:3,home:0};
+const sea=id=>places[id][3], number=n=>n.toLocaleString('en-US'), altitude=id=>(['up','peak','down'].includes(id)?'':'约 ')+number(sea(id))+' m';
+const btn=(i,label)=>'<button type="button" class="anchor" data-station="'+i+'">'+label+'</button>';
+const dayOf=id=>plans[days].indexOf(id),nameOf=id=>places[id][0];
+function itinerary(){
+ if(view==='all'){
+  const train=days===5?'transfer':'compact';
+  return [['sz','arrival',0],['dali','arrival',2],['long',days===5?'lake':'compact',1],['lj',train,days===5?3:5],['up','snow',3],...(walk?[['peak','snow',-1]]:[]),['blue','snow',5],['ljg','home',1],['sz','home',2]].map(([id,d,i])=>{
+   const st=i===-1?extraWalk:legs[d][i],di=dayOf(d);
+   return [id,mmdd(addDate(di)),st[2],st[3],d,st[1],di+1];
+  });
+ }
+ const a=legs[view].slice();
+ if(view==='snow'&&walk)a.splice(4,0,extraWalk,['up','11:40','步行回上站','沿开放的栈道返回上站。时间紧张或身体不适就取消步行段，及时下撤。']);
+ return a;
+}
+function keyForMap(){
+ if(view==='snow')return focusMap||([0,rows.length-1].includes(idx)?'hill':'ice');
+ if(view==='compact')return focusMap||(idx<=2?'lake':'all');
+ return {all:'all',arrival:'lake',lake:'lake',transfer:'all',home:'town'}[view];
+}
+function svgMap(){
+ const m=keyForMap(),name=rows[idx][0],geo=id=>point(id,m),els=[],pins=[],notes=[],colors={teal:'#00796e',coral:'#c74b27',grey:'#435f70',air:'#284f74'};
+ const active=colors.coral,ink='#143946';
+ function line(pts,c='teal',dash=false){
+  const path=pts.map(q=>(typeof q==='string'?geo(q):q).join(',')).join(' ');
+  for(const [stroke,width] of [['#fff',5.9],[colors[c],3.3]])els.push('<polyline fill="none" stroke-linejoin="round" stroke-linecap="round" stroke="'+stroke+'" points="'+path+'" stroke-width="'+width+'" '+(dash&&width<4?'stroke-dasharray="6 5"':'')+'/>');
+ }
+ function arrow(x,y,deg,c='teal'){
+  els.push('<path transform="translate('+x+','+y+') rotate('+deg+')" d="M-5 -5L6 0 -5 5 -3 0Z" fill="'+colors[c]+'" stroke="white" stroke-width="1"/>')
+ }
+ function label(x,y,t,c='#476259',sz=12){
+  notes.push('<text x="'+x+'" y="'+y+'" text-anchor="middle" fill="'+c+'" stroke="#fff" stroke-opacity=".88" stroke-width="3.4" paint-order="stroke" font-size="'+sz+'" font-weight="600">'+t+'</text>');
+ }
+ function mark(ids,x,y,title,at,prefer){
+  if(typeof ids==='string')ids=[ids];
+  const id=ids[0],cur=ids.includes(name),ix=cur?idx:prefer!=null?prefer:rows.findIndex(r=>ids.includes(r[0]));
+  if(ix<0)return;
+  const [px,py]=at||geo(id),hot=cur?active:ink,txt=title||nameOf(id),tw=[...txt].reduce((w,g)=>w+(g.charCodeAt(0)>255?13:7),0)+17;
+  const color=cur?'#fff':ink;
+  pins.push({ix,x:px,y:py,cur,title:txt,svg:'<g data-station="'+ix+'" class="svg-target"><title>'+txt+'</title><path d="M'+px+' '+py+'L'+x+' '+y+'" stroke="'+hot+'" stroke-width="1.15"/><circle cx="'+px+'" cy="'+py+'" r="13" fill="'+hot+'" opacity="'+(cur?.24:0)+'"/><circle cx="'+px+'" cy="'+py+'" r="'+(cur?6.7:4.9)+'" fill="'+(cur?active:colors.teal)+'" stroke="white" stroke-width="2.2"/><rect x="'+(x-tw/2)+'" y="'+(y-13)+'" width="'+tw+'" height="26" rx="7" fill="'+(cur?active:'#fff')+'" stroke="'+(cur?active:'#b8ccc5')+'"/><text x="'+x+'" y="'+(y+4.5)+'" text-anchor="middle" font-weight="650" font-size="13" fill="'+color+'">'+txt+'</text></g>'});
+ }
+ const rail=['dz',[189,266],[185,251],[179,235],[178,221],[169,209],[174,187],[171,173],[174,161],[169,132],[180,116],[186,94],'lz'];
+ if(m==='all'){
+  line(['dali',[172,261],'dz']);line(rail);arrow(172,198,-76);arrow(174,151,-102);arrow(182,109,-74);
+  line(['lz','lj']);
+  label(102,157,'大丽铁路');label(206,234,'洱海','#1b7991',12);
+  label(152,114,'鹤庆');label(127,126,'剑川',ink,11);
+  if(view==='all'){
+   if(days===5)line(['dali','long',[168,243],'xi',[164,245],'dali']);else line(['dali','long']);
+   line(['lj','up','blue','ljg']);arrow(179,43,-95);arrow(184,81,89);
+   line([[295,279],'dlu'],'air',true);line(['dlu',[187,271],[178,269],'dali']);arrow(234,269,189,'air');
+   line(['ljg',[334,151]],'air',true);arrow(238,116,20,'air');
+   if(idx===rows.length-1){mark('sz',279,175,'飞回深圳 · 图外',[334,151],idx);label(278,247,'深圳出发 · 图外',colors.air,12)}
+   else{mark('sz',272,251,'深圳出发 · 图外',[295,279],0);label(281,167,'飞回深圳 · 图外',colors.air,12)}
+   mark('dali',113,268);mark('long',105,232,'洱海西岸');mark('lj',123,68);mark(['up','peak'],114,25,'玉龙雪山');mark('blue',238,24);mark('ljg',244,92);
+  }else{
+   mark('dali',113,247);mark('dz',235,275);mark('lz',246,86);mark('lj',123,48);
+   if(view==='compact')mark('long',237,232);
+   label(164,26,'玉龙雪山');label(247,128,'丽江方向');
+  }
+ }else if(m==='lake'){
+  label(74,120,'苍 山');label(162,112,'洱 海','#1a698b',14);
+  if(view==='arrival'){
+   line([[340,259],'dlu'],'air',true);arrow(307,243,207,'air');mark('sz',280,284,'深圳出发 · 图外',[339,259]);
+   line(['dlu',[249,238],[229,260],[197,261],[183,246],[165,209],'dali','south']);arrow(211,261,180);arrow(167,212,-116);
+   mark('dlu',287,188);mark('dali',100,158,'古城东门');mark('south',92,215);
+   label(127,56,'喜洲');label(167,279,'下关');
+  }else{
+   line(['dali','long']);mark('dali',84,192);mark('long',242,195);arrow(166,182,14);
+   if(view==='lake'){
+    line(['long',[166,171],'cai',[151,156],[131,135],[128,112],[131,78],'xi']);arrow(143,148,-132);arrow(130,92,-90);
+    line(['xi',[115,91],[112,127],'dali'],'grey',true);arrow(128,148,53,'grey');
+    mark('cai',216,151);mark('xi',74,48);
+    label(79,146,'回古城',colors.grey);label(203,259,'下关');
+   }else{
+    line(['long','dali',[171,222],[183,250],[198,263],'dz'],'grey',true);arrow(179,240,65,'grey');mark('dz',256,254);
+   }
+  }
+ }else if(m==='ice'){
+  line([[243,260],'gan',[193,157],'down']);arrow(232,221,-105);arrow(175,154,-168);
+  line(['down','up'],'coral');arrow(120,158,160,'coral');
+  if(walk)line(['up','peak'],'coral',true);
+  line(['down',[167,134],[180,119],'blue','gan',[259,260]],'grey',true);arrow(173,127,-48,'grey');arrow(207,147,65,'grey');arrow(247,234,65,'grey');
+  mark('lj',260,279,'丽江古城 · 图外',[251,260]);mark('gan',280,163);mark('blue',242,89);
+  mark('down',120,111);mark('up',95,207);
+  if(walk)mark('peak',50,142,'观景台');
+  label(61,60,'玉 龙 雪 山',ink,14);label(167,189,'大索道',active,12);label(188,239,'往市区',colors.grey,11);
+ }else if(m==='hill'){
+  line(['lj',[183,177],[183,142],[198,84],'gan','down','up'],'teal');
+  line(['up','down','blue','gan',[210,110],[195,177],'lj'],'grey',true);arrow(184,165,-90);arrow(205,132,102,'grey');
+  mark('lj',116,242);mark('gan',250,76);mark('down',176,17);mark(['up','peak'],91,59,'冰川公园');mark('blue',261,23);
+  label(150,175,'白沙');label(133,210,'束河');label(108,271,'拉市海','#1b7991');
+ }else{
+  line(['lj','lz',[185,155],[182,201],'ljg']);arrow(195,131,111);arrow(185,206,63);
+  line(['ljg',[334,275]],'air',true);arrow(253,250,17,'air');
+  mark('lj',132,55);mark('ljg',129,232);mark('sz',279,282,'飞往深圳 · 图外',[334,275]);
+  label(235,126,'丽江站');label(88,56,'',ink);label(89,93,'拉市海','#156985');
+ }
+ const focus=pins.find(p=>p.cur)||pins[0],cx=Math.max(174/zoom,Math.min(348-174/zoom,focus.x)),cy=Math.max(150/zoom,Math.min(300-150/zoom,focus.y));
+ const box=[cx-174/zoom,cy-150/zoom,348/zoom,300/zoom].join(' ');
+ const data=maps[m],scale=data.km*300/data.height*zoom;
+ const alt=m==='ice'?'冰川公园与蓝月谷':m==='hill'?'丽江至雪山接驳':m==='lake'?'大理与洱海':m==='town'?'丽江市区至三义机场':'大理至丽江';
+ $('geoMap').innerHTML='<svg viewBox="'+box+'" preserveAspectRatio="xMidYMid meet" aria-label="'+alt+'地形路线图" role="img"><image href="'+data.src+'" x="0" y="0" width="348" height="300"/>'+els.join('')+notes.join('')+pins.sort((a,b)=>a.cur-b.cur).map(p=>p.svg).join('')+'</svg><div class="bearing" aria-hidden="true">N<svg width="16" height="20" viewBox="0 0 16 20"><path fill="#153f49" d="M8 0L16 20 8 15 0 20Z"/><path fill="#d1784e" d="M8 0V15L16 20Z"/></svg></div><div class="scale"><b style="width:'+scale/3.48+'%"></b><span>'+data.km+' km</span></div>';
+ $('zoomMap').textContent=zoom===1?'＋':'−';$('zoomMap').setAttribute('aria-label',zoom===1?'放大选中位置':'还原地图');
+ $('scopeMap').hidden=!['snow','compact'].includes(view);
+ $('scopeMap').textContent=view==='snow'?(m==='ice'?'看市区接驳':'看景区细节'):(m==='lake'?'看跨城路线':'看洱海细节');
+}
+function profile(){
+ const a=rows.map(x=>sea(x[0])),max=Math.max(...a),min=Math.min(...a),span=Math.max(max-min,400);
+ const hi=a.indexOf(max),px=i=>22+i*304/(a.length-1),py=i=>24+(max-a[i])*53/span;
+ const pt=i=>px(i)+','+py(i),path=a.map((_,i)=>(i?'L':'M')+pt(i)).join(' ');
+ let marks='';
+ for(let i=0;i<a.length;i++){
+  const x=px(i),y=py(i),color=i===idx?'#c6532d':'#177568';
+  const time=view==='all'?('D'+rows[i][6]):rows[i][1];
+  const header=i===idx||i===hi&&Math.abs(px(idx)-x)>46;
+  marks+='<g class="svg-target" data-station="'+i+'"><title>'+nameOf(rows[i][0])+' · '+altitude(rows[i][0])+'</title><rect x="'+(x-16)+'" y="0" width="32" height="109" fill="transparent"/>';
+  if(i===idx)marks+='<line x1="'+x+'" x2="'+x+'" y1="'+y+'" y2="86" stroke="#c6532d" stroke-dasharray="3 3"/>';
+  marks+='<circle cx="'+x+'" cy="'+y+'" r="'+(i===idx?5.6:3.8)+'" stroke="white" stroke-width="1.6" fill="'+color+'"/>';
+  if(header)marks+='<text x="'+x+'" y="'+(y-10)+'" font-size="12.5" fill="'+color+'" font-weight="700" stroke="white" stroke-width="3" paint-order="stroke">'+number(a[i])+'</text>';
+  marks+='<text x="'+x+'" y="101" font-size="'+(a.length>8?10.6:11.8)+'" fill="'+(i===idx?color:'#46636a')+'" font-weight="'+(i===idx?'750':'500')+'">'+time+'</text></g>';
+ }
+ $('profile').innerHTML='<svg role="img" aria-label="各站地面海拔，单位米" viewBox="0 0 348 110" text-anchor="middle"><defs><linearGradient id="fillAlt" x1="0" y1="0" x2="0" y2="100%"><stop stop-color="#73c5ab" stop-opacity=".5"/><stop offset="1" stop-color="#d5f3e7" stop-opacity=".3"/></linearGradient></defs><path d="M18 25H330 M18 55H330 M18 85H330" stroke="#dfeae5" stroke-dasharray="3 3"/><path d="'+path+'L326 85H22 85Z" fill="url(#fillAlt)"/><path d="'+path+'" stroke="#197765" stroke-width="2.4" fill="none" stroke-linejoin="round"/>'+marks+'</svg>';
+ $('highPoint').textContent='最高 '+altitude(rows[hi][0]);
+}
+function tabLine(){
+ $('dayTabs').innerHTML=['all',...plans[days]].map((d,i)=>'<button type="button" class="mode-tab" data-view="'+d+'" aria-pressed="'+(view===d)+'" '+(d==='all'?'':'aria-label="第 '+i+' 天 '+tabNames[d]+' '+fmt(addDate(i-1))+'"')+'><small>'+(i?'D'+i:'总览')+'</small><span>'+(i?tabNames[d]:'全程')+'</span></button>').join('');
+}
+function routeURL(base){
+ const u=new URL(base);u.search='';u.hash='';
+ if(view!=='all'||days!==5||start!=='2027-02-08'||walk||idx!==initialStop[view]||location.protocol==='file:'){u.searchParams.set('days',days);u.searchParams.set('date',start)}
+ if(view!=='all')u.searchParams.set('day',view);
+ if(walk)u.searchParams.set('walk','1');
+ if(idx!==initialStop[view])u.searchParams.set('stop',idx+1);
+ return u;
+}
+function stepTime(i){
+ const t=rows[i];
+ return view==='all'?'D'+t[6]+' · '+t[5]:t[1];
+}
+function elapsed(i){
+ if(!i||view==='all')return '';
+ const minutes=t=>Number(t.slice(0,2))*60+Number(t.slice(3));
+ const n=minutes(rows[i][1])-minutes(rows[i-1][1]);
+ return (Math.floor(n/60)?Math.floor(n/60)+' 小时':'')+(n%60?n%60+' 分':'');
+}
+function selectStop(i,manual=true){
+ if(manual)pauseTrip();
+ idx=Math.min(rows.length-1,Math.max(i,0));
+ zoom=1;focusMap='';
+ const [id,t,task,info,dy]=rows[idx],delta=idx?sea(id)-sea(rows[idx-1][0]):0;
+ let compare=idx?(delta===0?'与上站等高':(delta>0?'上升 ':'下降 ')+number(Math.abs(delta))+' m'):'行程起点';
+ $('spotTime').textContent=view==='all'?t+' · '+rows[idx][5]:t;
+ $('spotName').textContent=nameOf(id);
+ $('spotAlt').textContent=altitude(id);
+ $('spotDelta').textContent=compare;
+ $('where').href=mapURL(places[id][4],places[id][5]);
+ $('where').innerHTML=pin+'高德地点';
+ $('where').setAttribute('aria-label','高德地图查看'+nameOf(id));
+ $('story').textContent=info;
+ $('stepHeading').textContent=(view==='all'?'第 '+rows[idx][6]+' 天 · ':'')+task;
+ $('openDay').hidden=view!=='all';$('openDay').textContent=view==='all'?'查看第 '+rows[idx][6]+' 天':'';
+ $('timeGap').textContent=elapsed(idx)?'距上站 '+elapsed(idx)+'，含游览与等待':'';
+ $('stationList').innerHTML=rows.map((a,j)=>'<li><button type="button" class="station '+(idx===j?'is-current':'')+'" data-station="'+j+'" aria-pressed="'+(idx===j)+'"><span class="st-time">'+stepTime(j)+'</span><i></i><span class="st-name">'+nameOf(a[0])+'</span><span class="st-head">'+altitude(a[0])+'</span></button></li>').join('');
+ $('stepBack').disabled=!idx;$('stepNext').disabled=idx===rows.length-1;
+ $('playRoute').textContent=playing?'暂停':idx===rows.length-1?'重播':'播放';
+ $('stepCount').textContent=(idx+1)+' / '+rows.length;
+ svgMap();profile();
+ if(location.protocol!=='file:')try{const u=routeURL(location.href);u.hash=location.hash;if(u.href!==location.href)history.replaceState(null,'',u.pathname+u.search+u.hash)}catch(e){}
+}
+function pauseTrip(){
+ if(playing)clearInterval(playing);playing=0;
+ $('playRoute').textContent=idx===rows.length-1?'重播':'播放';
+}
+function setupRoute(d,first){
+ pauseTrip();view=d;rows=itinerary();tabLine();
+ const all=view==='all',snow=view==='snow';
+ $('sceneTitle').textContent=all?'深圳 · 大理 · 丽江 · 深圳':routes[d][0];
+ $('routeIntro').textContent=all?(days===5?'先住大理两晚，再到丽江住两晚。':'大理住一晚，丽江住两晚。')+'雪山安排在返程前一天。':routes[d][1];
+ $('tripDay').textContent=all?fmt(addDate(0))+' 至 '+fmt(addDate(days-1)):fmt(addDate(dayOf(d)))+' · 第 '+(dayOf(d)+1)+' 天';
+ $('walkRow').hidden=!snow;
+ $('walk').checked=walk;
+ $('snowRoute').hidden=snow;
+ $('routeKey').textContent=snow?'实线上山 · 虚线下山':d==='lake'?'实线北行 · 虚线南返':d==='compact'?'湖边折返 · 动车北行':['transfer'].includes(d)?'由南向北 · 动车段示意':'实线地面 · 虚线航段';
+ $('plotNote').textContent=all?'按站点顺序排列。点圆点查看当日时刻。':'点圆点查看该站。横轴按停靠顺序等距排列。';
+ $('warning').hidden=!snow;
+ $('snowChange').textContent=walk?'另含步行上升 174 米，需原路返回。':'默认止步于 4,506 米上站。';
+ if(!all){selectedDay=dayOf(d);renderDay()}
+ $('morePlan').hidden=all;
+ $('morePlan').open=false;
+ selectStop(first==null?initialStop[view]:first);
+}
+function resetAtlas(first=false){
+ if(view!=='all'&&!plans[days].includes(view))view=days===4?'compact':'lake';
+ const urlStop=Number(query.get('stop'));
+ setupRoute(view,first&&Number.isInteger(urlStop)&&urlStop>0?urlStop-1:undefined);
+}
+function goSnow(){
+ setupRoute('snow');$('itinerary').scrollIntoView({block:'start'});
+}
+function alignRoute(){if(matchMedia('(max-width:760px)').matches)$('dayTabs').scrollIntoView({block:'start'})}
+$('dayTabs').addEventListener('click',e=>{const b=e.target.closest('[data-view]');if(b){setupRoute(b.dataset.view);alignRoute()}});
+for(const node of ['geoMap','profile','stationList']){
+ $(node).addEventListener('click',e=>{
+  const station=e.target.closest('[data-station]');if(!station)return;
+  const i=+station.dataset.station,keyboard=e.detail===0;
+  selectStop(i);
+  if(!keyboard&&node!=='geoMap')alignRoute();
+  if(keyboard)$('stationList').querySelectorAll('button')[i].focus({preventScroll:true});
+ });
+}
+$('openDay').onclick=()=>{const a=rows[idx],d=a[4],at=legs[d].findIndex(p=>p[0]===a[0]&&p[1]===a[5]);const active=a[0]==='peak'?4:walk&&d==='snow'&&at>3?at+2:Math.max(0,at);setupRoute(d,active);$('itinerary').scrollIntoView({block:'start'})};
+$('scopeMap').onclick=()=>{pauseTrip();zoom=1;const m=keyForMap();focusMap=({hill:'ice',ice:'hill',all:'lake',lake:'all'})[m];if(view==='compact'&&m==='all'&&idx>3){selectStop(1);return}svgMap()};
+$('zoomMap').onclick=()=>{pauseTrip();zoom=zoom===1?1.6:1;svgMap()};
+$('walk').onchange=e=>{walk=e.target.checked;setupRoute('snow',walk?4:3);alignRoute()};
+$('snowRoute').onclick=goSnow;
+$('jumpIce').onclick=goSnow;
+$('stepBack').onclick=()=>selectStop(idx-1);
+$('stepNext').onclick=()=>selectStop(idx+1);
+$('playRoute').onclick=()=>{
+ if(playing){pauseTrip();return}
+ if(idx===rows.length-1)selectStop(0);
+ playing=setInterval(()=>{if(idx===rows.length-1){pauseTrip();return}selectStop(idx+1,false);if(idx===rows.length-1)pauseTrip()},3100);
+ $('playRoute').textContent='暂停';
+};
+document.addEventListener('visibilitychange',()=>{if(document.hidden)pauseTrip()});
+
+if(Array.isArray(saved.costs)&&saved.costs.length===7){saved.costs.forEach((n,i)=>{if(Number.isFinite(n)&&n>=0)$(costIds[i]).value=Math.min(n,Number($(costIds[i]).max))});if(saved.days&&saved.days!==days)$('local').value=Math.max(0,Number($('local').value)+(days-saved.days)*80)}else $('local').value=days===4?820:900;
 renderDays();renderChecks();
-if('IntersectionObserver'in window){const navLinks=[...document.querySelectorAll('.nav-inner a,.mobile-nav a')];const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting)navLinks.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+entry.target.id))})},{rootMargin:'-80px 0px -65% 0px',threshold:0});['overview','itinerary','transport','snow','budget','checklist'].forEach(id=>observer.observe($(id)))}
-</script>
-</body></html>
+if('IntersectionObserver'in window){const navLinks=[...document.querySelectorAll('.nav-inner a,.mobile-nav a')];const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting)navLinks.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+entry.target.id))})},{rootMargin:'-80px 0px -65% 0px',threshold:0});['itinerary','overview','transport','snow','budget','checklist'].forEach(id=>observer.observe($(id)))}
+
+</script></body></html>
